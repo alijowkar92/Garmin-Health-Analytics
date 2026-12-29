@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.env
+.env.*
+Garmin Evening Archive/
+archive/
+data/
+*.json
+*.txt
+*.html
+*.svg
+*.zip
+*.csv
+*.log
+*.tmp
